@@ -130,6 +130,8 @@ venv/bin/python guide_sim.py --headless --seed 4  # safety metrics only
 
 Runs are saved to `runs/`. `--seed N` repeats an exact run.
 
+Built and tested on macOS. It uses the system Helvetica font for the overlay and the `say` command for speech, so other systems need `FONT_FILE` and the speech calls in `guide_sim.py` changed.
+
 ## Sources
 
 1. RNIB, key statistics.
@@ -141,3 +143,7 @@ Runs are saved to `runs/`. `--seed N` repeats an exact run.
 7. Schöller et al., *What the Constant Velocity Model Can Teach Us About Pedestrian Motion Prediction*, RA-L 2020.
 8. Kayukawa et al., guiding blind users through crowds with a suitcase robot (CaBot), IMWUT 2020.
 9. Trautman and Krause, *Unfreezing the robot*, IROS 2010.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). The licence covers the code and my own graphics. The quote from Jennie belongs to Guide Dogs (Annual Report 2025) and isn't covered by it.
